@@ -8,7 +8,7 @@ define function !!PMLSQLITEPATH() is STRING
         elseif !!module().product eq 'AVEVA E3D Design' and !!module().version.MatchWild('Mk3.1.*') then
             !ver = 'E3D3.1'
         else
-            !ver = 'UE4.0'
+            !ver = 'UE'
         endif
         !!PMLSQLITEPATH = !!PML.GetPathName(!myself).Replace('/', '\').Replace(!myself, !ver + '\' + !bin, -1, 1)
     endif
